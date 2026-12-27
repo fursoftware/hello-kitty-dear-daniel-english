@@ -32,7 +32,7 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
-4. Play the new ROM in a Game Boy Color emulator, or on real hardware with a flashcart (this version has not been tested on hardware).
+4. Play the new ROM in a Game Boy Color emulator, or on real hardware with a flashcart. It has been started on a real Game Boy with an EverDrive-style flashcart, but not played all the way through on one.
 
 If you have Python 3, you can download this whole repository and use the included script instead:
 
