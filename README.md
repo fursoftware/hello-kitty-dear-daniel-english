@@ -3,13 +3,13 @@
 A fan-made English translation of **Hello Kitty to Dear Daniel no Dream Adventure**,
 a Japan-only Game Boy Color game starring Sanrio's Hello Kitty and Dear Daniel.
 
-| Title screen | Main menu | World map | Story |
+| Title screen | Main menu | Story | Costumes |
 |:---:|:---:|:---:|:---:|
-| ![Title screen](images/01-title.png) | ![The main menu with Link-Up & Games selected](images/02-main-menu.png) | ![The world map with Peru as the next stop](images/03-world-map.png) | ![Kitty beside a giant tree in a story scene](images/04-story.png) |
-| **Stages** | **Costumes** | **Puroland** | **Hints** |
-| ![Kitty in the Peru stage](images/05-stage.png) | ![The Angel costume, which lets Kitty fly](images/06-costumes.png) | ![Walking around Puroland](images/07-puroland.png) | ![A hint about Love Points](images/08-hints.png) |
-| **Minigames** | **Gifts** | **Photo album** | **Music** |
-| ![Choosing a minigame and opponent](images/09-minigames.png) | ![Choosing a gift to send](images/10-gifts.png) | ![A photo of Kitty in the album](images/11-photos.png) | ![The music list](images/12-music.png) |
+| ![Title screen](images/01-title.png) | ![The main menu with Play Game selected](images/02-main-menu.png) | ![Kitty beside a giant tree in a story scene](images/03-story.png) | ![The Angel costume, which lets Kitty fly](images/04-costumes.png) |
+| **Bean Tree** | **Bermuda** | **Japan** | **Neverland** |
+| ![Flying over the giant beanstalk](images/05-bean-tree.png) | ![Underwater ruins in Bermuda](images/06-bermuda.png) | ![A temple at dusk in Japan](images/07-japan.png) | ![Scoring 400 points in the Neverland forest](images/08-neverland.png) |
+| **Ice Castle** | **Love Shot minigame** | **Photo album** | **Puroland** |
+| ![Defeating an enemy in the Ice Castle](images/09-ice-castle.png) | ![Dodging Fenrir's attack](images/10-love-shot.png) | ![Kitty posing in an American canyon](images/11-photos.png) | ![Walking around Puroland](images/12-puroland.png) |
 
 ## What is translated
 
